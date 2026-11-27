@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #859ebd;
+  color: #2d54be;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  line-height: 1.6;
+  font-size: 18px;
+}
+h1 {
+  color: #122a79d5;
+  font-size: 36px;
+}
+.hero {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px 0;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+h2 {
+  color: hsl(241, 58%, 24%);
+  border-bottom: 2px solid #122a79d5;
+  padding-bottom: 5px;
+  margin-top: 40px;
+}
+@media (max-width: 600px) {
+  body {
+    font-size: 17px;
+    padding: 24px 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  a {
+    display: block;
+    text-align: center;
+  }
+}
